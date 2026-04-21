@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srisha Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:#f1f5f9;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+}
+
+nav h2{color:#00f5d4;}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#e2e8f0;
+    text-decoration:none;
+}
+
+nav ul li a:hover{color:#00f5d4;}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:160px;
+    border-radius:50%;
+    border:5px solid #00f5d4;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:45px;
+    color:#00f5d4;
+}
+
+.hero span{color:#ff6b6b;}
+
+.hero p{margin-top:10px;color:#cbd5e1;}
+
+.btn{
+    margin-top:20px;
+    padding:12px 28px;
+    border-radius:30px;
+    border:none;
+    background:linear-gradient(45deg,#00f5d4,#ff6b6b);
+    color:white;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+section{padding:80px 8%;}
+
+h1{margin-bottom:20px;color:#00f5d4;}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.15);
+}
+
+/* SKILLS */
+.skill{
+    background:rgba(255,255,255,0.08);
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.6);
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>SG</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#interests">interests</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <img src="C:\Users\raju\Pictures\WhatsApp Image 2026-04-15 at 7.42.16 PM.jpeg" alt="Profile">
+    <h1><span>Srisha G</span></h1>
+    <p id="typing"></p>
+    <button class="btn" onclick="downloadResume()">Download Resume</button>
+</section>
+
+<section id="about">
+    <h1>About Me</h1>
+    <p>I’m a passionate web developer skilled in HTML, CSS, JavaScript, Python, and C.</p>
+    <div class="cards">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Building responsive websites</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h1>Projects</h1>
+    <div class="cards">
+        <div class="card">Leaf Classification</div>
+        <div class="card">Quiz App</div>
+        <div class="card">Tic-Tac-Toe</div>
+    </div>
+</section>
+
+<section id="education">
+    <h1>Education</h1>
+    <div class="cards">
+        <div class="card">MCA - MIT Mysore</div>
+        <div class="card">BCA - MIT College</div>
+        <div class="card">PUC - Manasa PU College</div>
+        <div class="card">10th - CBSE</div>
+    </div>
+</section>
+
+<section id="skills">
+    <h1>Skills</h1>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Python</div>
+</section>
+
+<section id="certificates">
+    <h1>Certificates</h1>
+    <div class="cards">
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\basic.jpeg">
+            Basic Computer Certificate
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\vijesha.jpeg">
+            Web Development
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\diji.jpeg">
+            Digital Productivity with AI
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\elivate.jpeg">
+            Python
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\process.jpeg">
+            Customer Engagement: Problem Solving and Process controls
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\ai.jpeg">
+            AI Fundamentals
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\ayurvedic.jpeg">
+            Conference paper presentation certificate on the basis of an efficient transfer learning framework for large scale ayurvedic leaf classification
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\raju\Pictures\pre.jpeg">
+            Customer Engagement: Communication and personality dynamics
+        </div>
+
+    </div>
+</section>
+
+<section id="interests">
+    <h1>Interests</h1>
+    <div class="cards">
+        <div class="card">💻 Web Development</div>
+        <div class="card">🤖 Artificial Intelligence</div>
+        <div class="card">📚 Learning New Technologies</div>
+        <div class="card">🎨 Drawing</div>
+        <div class="card">🎵 Music</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Contact</h1>
+    <p>📞 8660966471</p>
+    <p>📧 ssrisha87@email.com</p>
+    <p>📍 Gundlupet, chamarajnagara, Karnataka, India</p>
+</section>
+
+<footer>
+    © 2026 Srisha G | Portfolio
+</footer>
+
+<script>
+const text=["Web Developer","UI Designer","Learner"];
+let i=0,j=0,current="",isDeleting=false;
+
+function type(){
+    if(i<text.length){
+        if(!isDeleting && j<=text[i].length){
+            current=text[i].substring(0,j++);
+        }
+        else if(isDeleting && j>=0){
+            current=text[i].substring(0,j--);
+        }
+
+        document.getElementById("typing").innerHTML=current;
+
+        if(j==text[i].length) isDeleting=true;
+        if(j==0 && isDeleting){isDeleting=false;i++;}
+    }else{i=0;}
+
+    setTimeout(type,100);
+}
+type();
+
+function downloadResume(){
+    window.open("resume.pdf");
+}
+</script>
+
+</body>
+</html>
